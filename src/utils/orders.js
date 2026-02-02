@@ -1,8 +1,13 @@
-export function getBalance(order) {
-  // Balance > 0 => falta por cobrar
-  // Balance <= 0 => al día (o saldo a favor si negativo, pero eso lo tratamos aparte)
-  return (order?.financials?.total ?? 0) - (order?.financials?.paid ?? 0);
-}
+export const getBalance = (order) => {
+  if (!order) return 0;
+
+  // Usamos los nombres reales de tu tabla
+  const total = parseFloat(order.total_bruto || 0);
+  const paid = parseFloat(order.pagado || 0); // ¡Ahora se llama pagado!
+
+  const balance = total - paid;
+  return balance > 0 ? balance : 0;
+};
 
 export function getRefundCredit(order) {
   // Para Reembolso: saldo a favor (lo que debemos pagar) = 75% de lo pagado

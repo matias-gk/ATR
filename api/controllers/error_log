@@ -1,0 +1,500 @@
+[29-Dec-2025 05:37:15 UTC] PHP Warning:  Undefined variable $conn in /home/lardilla/public_html/atr/api/controllers/estados.php on line 9
+[29-Dec-2025 05:37:15 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/lardilla/public_html/atr/api/controllers/estados.php:9
+Stack trace:
+#0 /home/lardilla/public_html/atr/api/controllers/estados.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/estados.php on line 9
+[29-Dec-2025 05:39:05 UTC] PHP Warning:  Undefined variable $conn in /home/lardilla/public_html/atr/api/controllers/estados.php on line 16
+[29-Dec-2025 05:42:11 UTC] PHP Warning:  require_once(/home/lardilla/public_html/atr/api/controllers/../config/db.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/estados.php on line 12
+[29-Dec-2025 05:42:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/lardilla/public_html/atr/api/controllers/../config/db.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/estados.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/estados.php on line 12
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:01 UTC] PHP Warning:  Trying to access array offset on int in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[29-Dec-2025 21:43:12 UTC] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home/lardilla/public_html/atr/api/controllers/orders.php:74
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/orders.php on line 74
+[06-Jan-2026 18:00:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:38 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:38 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:00:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:03:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:03:41 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos_create.php on line 12
+[06-Jan-2026 18:03:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos_create.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos_create.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:27 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_receta_save.php on line 12
+[06-Jan-2026 18:04:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_receta_save.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_receta_save.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[06-Jan-2026 18:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[07-Jan-2026 17:15:29 UTC] PHP Warning:  Undefined array key "clientName" in /home/lardilla/public_html/atr/api/controllers/orders.php on line 142
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:08:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:09:19 UTC] PHP Warning:  Undefined array key "clientName" in /home/lardilla/public_html/atr/api/controllers/orders.php on line 142
+[08-Jan-2026 16:11:58 UTC] PHP Warning:  Undefined array key "clientName" in /home/lardilla/public_html/atr/api/controllers/orders.php on line 142
+[08-Jan-2026 16:32:05 UTC] PHP Warning:  Undefined array key "unitPrice" in /home/lardilla/public_html/atr/api/controllers/orders.php on line 175
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 16:55:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:05:42 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:42 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:42 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:42 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:45 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:45 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:45 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:45 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:46 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:46 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:51 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:51 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:53 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:53 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:05:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:05:58 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:58 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:05:58 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:05:58 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:06:02 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:06:02 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:06:04 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:06:04 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:06:05 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:06:05 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:06:13 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:06:13 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:06:13 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 21
+[08-Jan-2026 17:06:13 UTC] PHP Warning:  Undefined variable $method in /home/lardilla/public_html/atr/api/controllers/orders.php on line 95
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 17:09:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 19:23:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/insumos.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/insumos.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[08-Jan-2026 20:09:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 03:37:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 03:39:10 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:39:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 03:39:10 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 03:39:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/parametros.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/parametros.php on line 12
+[10-Jan-2026 04:05:16 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:16 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:21 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:21 UTC] PHP Warning:  require_once(../api/config.php): Failed to open stream: No such file or directory in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12
+[10-Jan-2026 04:05:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../api/config.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/lardilla/public_html/atr/api/controllers/productos_full.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/lardilla/public_html/atr/api/controllers/productos_full.php on line 12

@@ -1,46 +1,95 @@
 // src/utils/api.js
 
-// 1. Definimos la URL de tu servidor real
-const BASE_URL = "https://atr.atrevido.cl";
+// Define la URL base única. 
+// Al apuntar a /api, el .htaccess lo mandará a index.php
+const BASE_URL = "https://atr.atrevido.cl/api";
 
+/**
+ * Función genérica para peticiones GET
+ */
 export async function apiGet(endpoint) {
-  // Si endpoint ya trae "https...", lo usa. Si no, le pega la BASE_URL
-  const url = endpoint.startsWith("http") ? endpoint : `${BASE_URL}${endpoint}`;
-  
-  const res = await fetch(url, { headers: { Accept: "application/json" } });
-  if (!res.ok) throw new Error(`GET ${url} failed (${res.status})`);
-  return res.json();
-}
+  // Quitamos la barra inicial si viene, para evitar dobles barras //
+  const cleanEndpoint = endpoint.startsWith("/") ? endpoint.slice(1) : endpoint;
+  const url = `${BASE_URL}/${cleanEndpoint}`;
 
-export async function apiPost(endpoint, body) {
-  // Lo mismo aquí: aseguramos la ruta completa
-  const url = endpoint.startsWith("http") ? endpoint : `${BASE_URL}${endpoint}`;
+  try {
+    const res = await fetch(url, {
+      method: "GET",
+      headers: {
+        "Accept": "application/json",
+        "Content-Type": "application/json"
+      },
+    });
 
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body ?? {}),
-  });
-  
-  const data = await res.json().catch(() => ({}));
-  
-  if (!res.ok) {
-     // Mostramos el error que venga del PHP
-     throw new Error(data?.error || `POST ${url} failed (${res.status})`);
+    if (!res.ok) {
+      // Intentamos leer el error que manda el PHP
+      const errorData = await res.json().catch(() => ({})); 
+      throw new Error(errorData.error || `Error GET ${res.status}: ${res.statusText}`);
+    }
+
+    return await res.json();
+  } catch (error) {
+    console.error("API GET Error:", error);
+    throw error;
   }
-  return data;
 }
 
-export async function apiPatch(endpoint, body) {
-  const url = endpoint.startsWith("http") ? endpoint : `${BASE_URL}${endpoint}`;
-  
-  const res = await fetch(url, {
-    method: "PATCH",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body ?? {}),
-  });
-  
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data?.error || `PATCH ${url} failed (${res.status})`);
-  return data;
+/**
+ * Función genérica para peticiones POST (Crear/Acciones)
+ */
+export async function apiPost(endpoint, body = {}) {
+  const cleanEndpoint = endpoint.startsWith("/") ? endpoint.slice(1) : endpoint;
+  const url = `${BASE_URL}/${cleanEndpoint}`;
+
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: {
+        "Accept": "application/json",
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(body),
+    });
+
+    const data = await res.json().catch(() => ({}));
+
+    if (!res.ok) {
+      throw new Error(data.error || `Error POST ${res.status}: ${res.statusText}`);
+    }
+
+    return data;
+  } catch (error) {
+    console.error("API POST Error:", error);
+    throw error;
+  }
+}
+
+/**
+ * Función genérica para peticiones PATCH/PUT (Actualizar)
+ */
+export async function apiPatch(endpoint, body = {}) {
+  const cleanEndpoint = endpoint.startsWith("/") ? endpoint.slice(1) : endpoint;
+  const url = `${BASE_URL}/${cleanEndpoint}`;
+
+  try {
+    const res = await fetch(url, {
+      method: "PATCH", // O PUT, según prefieras, pero index.php acepta ambos
+      headers: {
+        "Accept": "application/json",
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(body),
+    });
+
+    const data = await res.json().catch(() => ({}));
+
+    if (!res.ok) {
+      throw new Error(data.error || `Error PATCH ${res.status}: ${res.statusText}`);
+    }
+
+    return data;
+  } catch (error) {
+    console.error("API PATCH Error:", error);
+    throw error;
+  }
 }

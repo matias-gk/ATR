@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react"; // <--- FALTABA ESTO
 import { apiPost } from "../utils/api";
 import { AlertCircle, Lock } from "lucide-react";
 import { useAuth } from "../context/AuthContext.jsx";
@@ -17,7 +17,9 @@ export default function LoginScreen() {
     setLoading(true);
 
     try {
-      const res = await apiPost("/api/auth/login", {
+      // CORRECCIÓN DE RUTA:
+      // Usamos "/auth/login" limpio. api.js se encarga de poner https://.../api
+      const res = await apiPost("/auth/login", {
         usuario: user,
         password: pass,
       });
@@ -27,10 +29,11 @@ export default function LoginScreen() {
         return;
       }
 
-      // ✅ acá sí existe: viene del AuthContext
-  login(res.user);
-  } catch (err) {
-      setError(String(err?.message || err));
+      // Si todo sale bien, logueamos
+      login(res.user);
+    } catch (err) {
+      console.error(err);
+      setError("Error de conexión o credenciales inválidas");
     } finally {
       setLoading(false);
     }

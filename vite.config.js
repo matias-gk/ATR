@@ -1,17 +1,26 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      // Todo lo que empiece con /api se manda al servidor PHP
       "/api": {
-        target: "http://localhost",  // <- tu servidor PHP en local (Apache)
+        target: "https://atr.atrevido.cl",
         changeOrigin: true,
-        secure: false,
+        secure: true,
       },
     },
   },
-})
+  build: {
+    chunkSizeWarningLimit: 1000,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'vendor-react': ['react', 'react-dom'],
+          'vendor-utils': ['lucide-react', 'recharts'],
+        },
+      },
+    }
+  }
+});
