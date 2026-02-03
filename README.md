@@ -1,16 +1,50 @@
-# React + Vite
+# ATR - Atrevido Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
+ATR (Atrevido Manager) es una plataforma de gestión integral diseñada para tiendas de personalización urbana. Permite administrar pedidos, clientes, finanzas y el flujo de producción de manera eficiente.
 
-Currently, two official plugins are available:
+## Características Principales
+- **Dashboard en Tiempo Real**: Visualización de métricas clave, pedidos recientes y estados financieros.
+- **Sistema Kanban**: Gestión visual del flujo de producción (Pendientes, En Proceso, Terminados).
+- **Gestión de Pedidos**: Seguimiento detallado de pedidos activos e históricos, incluyendo estados de pago y entrega.
+- **Base de Clientes**: Perfiles detallados de clientes con historial de compras y gestión de deudas.
+- **Módulo de Finanzas**: Control de ingresos, egresos y saldos pendientes.
+- **Manufactura**: Gestión específica para procesos de fabricación e insumos.
+- **Licitaciones**: Vista dedicada para el manejo de presupuestos y propuestas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tecnologías Utilizadas
+- **Frontend**: React + Vite
+- **Estilos**: Tailwind CSS
+- **Estado Global**: React Context & Hooks
+- **Backend**: API REST personalizada (PHP/MySQL)
 
-## React Compiler
+## Instalación y Configuración
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/matias-gk/ATR.git
+   ```
 
-## Expanding the ESLint configuration
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Configura las variables de entorno si es necesario (ver archivo de configuración de API).
+
+4. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+
+## Estructura del Proyecto
+- `/src/views`: Diferentes módulos de la aplicación (Dashboard, Kanban, Clientes, etc.)
+- `/src/components`: Componentes reutilizables y modales.
+- `/src/hooks`: Lógica de sincronización con la API.
+- `/api`: (Si está incluido) Código del servidor backend.
+
+## Contribución
+Este es un proyecto privado para la gestión de **Atrevido**.
+
+---
+Desarrollado con ❤️ para Atrevido.
